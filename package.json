@@ -1,0 +1,22 @@
+{
+  "name": "be-project-v1",
+  "version": "1.0.0",
+  "description": "Backend Project",
+  "keywords": [
+    "NodeJs",
+    "Express",
+    "MongoDB",
+    "Backend"
+  ],
+  "license": "ISC",
+  "author": "rajeev",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
